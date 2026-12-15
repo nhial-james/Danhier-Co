@@ -1,0 +1,12 @@
+# Generated or downloadable files - keep out of Git
+__pycache__/
+photo_src/
+before/
+after*/
+vis*/
+*.png
+!icons_src/*.png
+!partner_logos/**/*.png
+audit_*.txt
+audit_report.json
+jobs.backup.json

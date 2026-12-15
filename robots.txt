@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /_site_tools/
+Disallow: /api/
+
+Sitemap: https://[DOMAIN]/sitemap.xml

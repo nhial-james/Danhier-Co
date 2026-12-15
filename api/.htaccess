@@ -1,0 +1,9 @@
+# Only the three form endpoints may be requested from the web.
+Options -Indexes
+<FilesMatch "^(config|lib)\.php$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+    php_value upload_max_filesize 6M
+    php_value post_max_size 8M
+</IfModule>
